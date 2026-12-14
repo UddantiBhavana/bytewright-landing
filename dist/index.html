@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bytewright – the technical club at Northfield Institute</title>
+  <meta name="description" content="Bytewright is a student technical club: weekly build nights, hack days and talks. Join this term.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="break-words bg-paper text-ink font-sans text-base leading-relaxed antialiased">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-10 focus:bg-white focus:px-4 focus:py-2">Skip to main content</a>
+
+  <header class="border-b border-line bg-white">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-3 md:px-8">
+      <a href="#top" class="font-display text-xl font-bold tracking-tight">Bytewright</a>
+      <nav aria-label="Main">
+        <ul class="flex flex-wrap gap-x-5 gap-y-1">
+          <li><a class="block py-2 underline-offset-4 hover:underline" href="#events">Events</a></li>
+          <li><a class="block py-2 underline-offset-4 hover:underline" href="#join">Join</a></li>
+          <li><a class="block py-2 underline-offset-4 hover:underline" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" aria-labelledby="hero-title" class="mx-auto grid grid-cols-1 max-w-6xl gap-8 px-4 py-12 md:grid-cols-2 md:items-center md:gap-12 md:px-8 md:py-20">
+      <div>
+        <h1 id="hero-title" class="font-display text-4xl font-bold leading-tight sm:text-5xl">Build things that run.</h1>
+        <p class="mt-4 max-w-prose text-lg">Bytewright is the Northfield Institute technical club. We meet every Wednesday to solder, code and ship small projects together. No experience needed.</p>
+        <p class="mt-6"><a href="#join" class="inline-block rounded-sm bg-moss px-6 py-3 font-semibold text-white hover:bg-moss-dark">Join the club</a></p>
+      </div>
+      <pre aria-hidden="true" class="overflow-x-auto rounded-sm bg-ink p-5 font-mono text-sm leading-relaxed text-paper"><code>$ make wednesday
+&gt; soldering iron .... ready
+&gt; laptops ........... ready
+&gt; pizza ............. ready
+&gt; you ............... <span class="text-signal">welcome</span><span class="caret text-signal">_</span></code></pre>
+    </section>
+
+    <section id="events" aria-labelledby="events-title" class="border-y border-line bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-12 md:px-8 md:py-16">
+        <h2 id="events-title" class="font-display text-3xl font-bold">Upcoming events</h2>
+        <p class="mt-2 max-w-prose">Everything is free for students. Rooms are in the Engineering Annex.</p>
+        <ul class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <li>
+            <article class="h-full border border-line border-t-4 border-t-moss bg-paper p-6">
+              <h3 class="text-xl font-bold break-words">Intro to microcontrollers</h3>
+              <p class="mt-1 text-sm"><time datetime="2027-01-20T18:00">Wed 20 Jan, 6:00 pm</time> · Lab 2</p>
+              <p class="mt-3">Blink an LED, read a sensor and learn how a board boots. Kits provided.</p>
+            </article>
+          </li>
+          <li>
+            <article class="h-full border border-line border-t-4 border-t-moss bg-paper p-6">
+              <h3 class="text-xl font-bold break-words">Git without fear</h3>
+              <p class="mt-1 text-sm"><time datetime="2027-01-27T18:00">Wed 27 Jan, 6:00 pm</time> · Room 104</p>
+              <p class="mt-3">Branches, merges and fixing the mistake you just made. Bring a laptop.</p>
+            </article>
+          </li>
+          <li>
+            <article class="h-full border border-line border-t-4 border-t-moss bg-paper p-6">
+              <h3 class="text-xl font-bold break-words">24-hour hack day</h3>
+              <p class="mt-1 text-sm"><time datetime="2027-02-06T09:00">Sat 6 Feb, 9:00 am</time> · Main hall</p>
+              <p class="mt-3">Teams of four build anything that works by Sunday morning. Prizes for finishing, not just winning.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="join" aria-labelledby="join-title" class="mx-auto grid grid-cols-1 max-w-6xl gap-10 px-4 py-12 md:grid-cols-2 md:gap-12 md:px-8 md:py-16">
+      <div>
+        <h2 id="join-title" class="font-display text-3xl font-bold">Become a member</h2>
+        <p class="mt-2 max-w-prose">Membership gets you build-night access, kit loans and the club chat. Tell us who you are and we will reach out.</p>
+        <p class="mt-4 max-w-prose border-l-4 border-signal bg-white p-4 text-sm" id="mock-note"><strong>Mockup only.</strong> This form is not connected to a server, so registrations are not saved until a backend is added.</p>
+      </div>
+      <form id="join-form" class="space-y-5 border border-line bg-white p-6" aria-describedby="mock-note" novalidate>
+        <div>
+          <label for="name" class="block font-semibold">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required class="mt-1 block w-full rounded-sm border border-ink bg-white px-3 py-2">
+        </div>
+        <div>
+          <label for="email" class="block font-semibold">College email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required class="mt-1 block w-full rounded-sm border border-ink bg-white px-3 py-2">
+        </div>
+        <button type="submit" class="w-full sm:w-auto rounded-sm bg-moss px-6 py-3 font-semibold text-white hover:bg-moss-dark">Request membership</button>
+        <p id="form-status" role="status" class="min-h-6 text-sm font-semibold"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contact" class="bg-ink text-paper">
+    <div class="mx-auto grid grid-cols-1 max-w-6xl gap-6 px-4 py-12 md:grid-cols-2 md:px-8">
+      <div>
+        <h2 class="font-display text-2xl font-bold">Contact</h2>
+        <p class="mt-2">Questions? Drop by Lab 2 on Wednesdays or write to us.</p>
+      </div>
+      <address class="not-italic">
+        <p>Email: <a class="underline underline-offset-4 break-words" href="mailto:hello@bytewright.example">hello@bytewright.example</a></p>
+        <p class="mt-1">Engineering Annex, Lab 2<br>Northfield Institute</p>
+      </address>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('join-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var s = document.getElementById('form-status');
+      s.textContent = this.checkValidity()
+        ? 'Mockup only: nothing was saved. A backend is needed to store registrations.'
+        : 'Please fill in your name and a valid email address.';
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+- link "Skip to main content":
+  - /url: "#main"
+- banner:
+  - link "Bytewright":
+    - /url: "#top"
+  - navigation "Main":
+    - list:
+      - listitem:
+        - link "Events":
+          - /url: "#events"
+      - listitem:
+        - link "Join":
+          - /url: "#join"
+      - listitem:
+        - link "Contact":
+          - /url: "#contact"
+- main:
+  - region "Build things that run.":
+    - heading "Build things that run." [level=1]
+    - paragraph: Bytewright is the Northfield Institute technical club. We meet every Wednesday to solder, code and ship small projects together. No experience needed.
+    - paragraph:
+      - link "Join the club":
+        - /url: "#join"
+  - region "Upcoming events":
+    - heading "Upcoming events" [level=2]
+    - paragraph: Everything is free for students. Rooms are in the Engineering Annex.
+    - list:
+      - listitem:
+        - article:
+          - heading "Intro to microcontrollers" [level=3]
+          - paragraph:
+            - time: Wed 20 Jan, 6:00 pm
+            - text: · Lab 2
+          - paragraph: Blink an LED, read a sensor and learn how a board boots. Kits provided.
+      - listitem:
+        - article:
+          - heading "Git without fear" [level=3]
+          - paragraph:
+            - time: Wed 27 Jan, 6:00 pm
+            - text: · Room 104
+          - paragraph: Branches, merges and fixing the mistake you just made. Bring a laptop.
+      - listitem:
+        - article:
+          - heading "24-hour hack day" [level=3]
+          - paragraph:
+            - time: Sat 6 Feb, 9:00 am
+            - text: · Main hall
+          - paragraph: Teams of four build anything that works by Sunday morning. Prizes for finishing, not just winning.
+  - region "Become a member":
+    - heading "Become a member" [level=2]
+    - paragraph: Membership gets you build-night access, kit loans and the club chat. Tell us who you are and we will reach out.
+    - paragraph:
+      - strong: Mockup only.
+      - text: This form is not connected to a server, so registrations are not saved until a backend is added.
+    - text: Full name
+    - textbox "Full name"
+    - text: College email
+    - textbox "College email"
+    - button "Request membership"
+    - status
+- contentinfo:
+  - heading "Contact" [level=2]
+  - paragraph: Questions? Drop by Lab 2 on Wednesdays or write to us.
+  - paragraph:
+    - text: "Email:"
+    - link "hello@bytewright.example":
+      - /url: mailto:hello@bytewright.example
+  - paragraph: Engineering Annex, Lab 2 Northfield Institute

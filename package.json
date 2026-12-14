@@ -1,0 +1,19 @@
+{
+  "name": "bytewright-landing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tailwindcss -i src/input.css -o dist/styles.css --minify && cp src/index.html dist/index.html",
+    "watch": "tailwindcss -i src/input.css -o dist/styles.css --watch",
+    "shots": "python3 scripts/shots.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "tailwindcss": "^4.1.11"
+  },
+  "private": true
+}
