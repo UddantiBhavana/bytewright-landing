@@ -1,8 +1,6 @@
 # Bytewright – responsive landing page for a college technical club
 
-Author: YOUR NAME · Course: YOUR COURSE · Date: DECEMBER 2026
-
-Static, mobile-first landing page built with HTML and Tailwind CSS v4 (local CLI build, no CDN).
+Static, mobile-first landing page built with HTML and Tailwind CSS v4 (local CLI build, no CDN). It has a Flexbox navigation bar, a Grid of event cards, a static membership form mockup and contact information.
 
 ## Screenshots
 | 320px (mobile) | 768px (tablet) | 1280px (desktop) |
@@ -17,7 +15,13 @@ npm install          # installs tailwindcss + @tailwindcss/cli
 npm run build        # writes dist/styles.css and copies src/index.html to dist/
 ```
 
-To view the page, open `dist/index.html` in a browser (double-click it). If you use a local server such as VS Code Live Server, serve the `dist` folder, not the project root.
+To view the page locally, run the command below and open http://localhost:3000 (press Ctrl+C to stop the server):
+
+```bash
+npx serve dist
+```
+
+You can also double-click `dist/index.html`. If you use a different local server such as VS Code Live Server, serve the `dist` folder, not the project root.
 
 Optional commands:
 
@@ -31,7 +35,7 @@ npm run shots        # screenshots, overflow check, Tab-order walk, accessibilit
 - `src/index.html` – page source; `src/input.css` – Tailwind entry, theme tokens, focus and reduced-motion rules
 - `dist/` – built output (committed so the page can be opened without building)
 - `screenshots/` – `landing-320.png`, `landing-768.png`, `landing-1280.png`, `accessibility-tree.txt`
-- `scripts/shots.py` – script that produced the screenshots and automated checks in "Test results"
+- `scripts/shots.py` – script that produced the screenshots and the automated checks in "Test results"
 
 ## Layout choices
 - **Documented breakpoint: `md` = 768px.** Below it everything is a single column. At 768px and up the hero, membership section and footer become two columns, and the event cards become a 2-column grid. At `lg` (1024px) the cards become 3 columns.
@@ -56,11 +60,15 @@ The membership form is a **static mockup**. It has no `action`, and its small in
 | Accessibility tree | see `screenshots/accessibility-tree.txt`: banner, navigation "Main", main, regions named by their headings, textboxes named "Full name" and "College email", contentinfo |
 
 ### Manual checks in my browser (DevTools)
-- Keyboard focus: << what you saw, e.g. "Tab order matched; focus ring visible on every control" >>
-- Accessibility panel: << e.g. "Name input is named 'Full name'; landmarks present" >>
-- 200% browser zoom: << e.g. "no horizontal scroll, text readable" >>
-- Reduced motion emulation: << e.g. "caret stopped blinking" >>
-- Network tab on submit: << e.g. "no request sent, confirming nothing is stored" >>
+| Check | Result |
+|---|---|
+| Local server | Ran `npx serve dist` and opened http://localhost:3000. Navigation, hero, three event cards, membership form with the "Mockup only" notice, and footer all displayed correctly. |
+| Responsive layout (device toolbar) | At 320px the page is a single column with no sideways scrolling. At 768px and 1280px the hero, form and footer are two columns; the event cards are two columns at 768px and three at 1280px. |
+| Keyboard focus | Pressing Tab moves through the skip link, logo, nav links, "Join the club", Full name, College email, "Request membership" and the email link in a logical order. Every control shows a visible focus outline. |
+| Accessibility panel | The full-page accessibility tree shows banner, navigation "Main", main, labelled regions and contentinfo. The inputs are named "Full name" and "College email". Headings go h1, h2, h3 with no skipped levels. |
+| 200% browser zoom | Text stays readable, the layout reflows, and there is no horizontal scroll bar. |
+| Reduced motion | With `prefers-reduced-motion: reduce` emulated in the Rendering tab, the blinking caret in the hero stops. |
+| Form submit / Network tab | Submitting an empty form shows "Please fill in your name and a valid email address." Submitting valid values shows "Mockup only: nothing was saved." The Network tab shows no request, confirming nothing is stored. |
 
 ### Issues found and fixed
-At 160px the card grid and submit button overflowed. Adding `grid-cols-1` with word-breaking and a full-width mobile button fixed both.
+In a 160px stress test (about 200% zoom of a 320px screen), the event cards and the submit button caused horizontal overflow. Adding `grid-cols-1` with word-breaking, and making the button full width on mobile, fixed both. A first attempt at `npm serve dist` failed because the correct command is `npx serve dist`.
